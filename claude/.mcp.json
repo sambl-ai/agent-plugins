@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "sambl": {
+    "Sambl": {
       "type": "http",
       "url": "https://mcp.sambl.ai/mcp"
     }
