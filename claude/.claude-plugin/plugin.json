@@ -1,6 +1,6 @@
 {
   "name": "sambl",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Sambl UI Kit knowledge, style adaptation and exact color calculations for Claude Desktop, Cowork and Claude Code.",
   "author": {
     "name": "Sambl"
@@ -9,6 +9,6 @@
   "repository": "https://github.com/sambl-ai/agent-plugins",
   "documentationUrl": "https://github.com/sambl-ai/agent-plugins#readme",
   "license": "MIT",
-  "icon": "./.claude-plugin/icon.png",
+  "icon": "./assets/sambl-mark.png",
   "privacyPolicyUrl": "https://sambl.ai/policy"
 }
